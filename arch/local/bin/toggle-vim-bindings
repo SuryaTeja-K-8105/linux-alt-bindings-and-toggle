@@ -1,0 +1,13 @@
+#!/bin/bash
+ON="/etc/keyd/templates/vim-on.conf"
+OFF="/etc/keyd/templates/vim-off.conf"
+
+if diff -q /etc/keyd/default.conf "$ON" > /dev/null 2>&1; then
+    sudo cp "$OFF" /etc/keyd/default.conf
+    notify-send "Vim Bindings" "OFF — Alt bindings disabled"
+else
+    sudo cp "$ON" /etc/keyd/default.conf
+    notify-send "Vim Bindings" "ON — Alt+hjkl = arrows, etc."
+fi
+
+sudo systemctl restart keyd

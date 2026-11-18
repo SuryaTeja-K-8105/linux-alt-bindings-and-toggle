@@ -2,6 +2,26 @@
 
 Vim-style keyboard navigation using **Alt + hjkl** as arrow keys, with a toggle to enable/disable via **Right Alt + Enter**.
 
+> [!IMPORTANT]
+> **🤖 AI agents / automated setup — start here.** Read [`AGENTS.md`](AGENTS.md)
+> before running anything. It detects the distro from `/etc/os-release` and
+> routes you to the right files: **Arch/EndeavourOS/Manjaro → [`arch/`](arch/)**
+> (use `bash arch/install.sh`, which uses `pacman` + polkit); **Fedora → the
+> original instructions below**. Do not run the Fedora/`dnf` commands on Arch.
+
+## Distro routing
+
+| Distro family | Files to use | Install |
+| --- | --- | --- |
+| Fedora / RHEL | repo root (original files) | Follow the `dnf` instructions in this README |
+| Arch, EndeavourOS, Manjaro, CachyOS, Garuda | [`arch/`](arch/) (added on branch `arch-config`) | `bash arch/install.sh` |
+| Debian / Ubuntu / other | not verified | Ask the user before adapting anything |
+
+The `arch/` directory and this routing note live on the **`arch-config`**
+branch. The original `main` branch files are unchanged. The Arch copies also
+fix the hardcoded `arduino` username in the `.desktop` file and sudoers rule by
+substituting the real user at install time.
+
 ## What's Included
 
 ### Keyd Configs

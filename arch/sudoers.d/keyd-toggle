@@ -1,0 +1,1 @@
+__USER__ ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart keyd, /usr/bin/cp /etc/keyd/templates/vim-on.conf /etc/keyd/default.conf, /usr/bin/cp /etc/keyd/templates/vim-off.conf /etc/keyd/default.conf

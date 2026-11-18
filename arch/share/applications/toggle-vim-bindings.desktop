@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Toggle Vim Bindings
+Comment=Toggle Alt vim keybindings on/off (Arch/EndeavourOS)
+Exec=/home/__USER__/.local/bin/toggle-vim-bindings
+Terminal=false
+Icon=configure-shortcuts
+Categories=Utility;
